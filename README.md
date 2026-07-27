@@ -1,5 +1,5 @@
 # CubicDoggo N01: Homemade 12-DOF 4-Legged Robot Recipe with Isaac Sim and Isaac Lab
-Cubic Doggo N01 Isaac Neucommu is upgraded from <a href="https://github.com/SphericalCowww/CubicDoggo_06Z">Cubic Doggo 06Z Neucommu</a>. The goal is to incorporate a simulation and reinforcement learning for walking gait control using Isaac Sim & Isaac Lab. An IMU is required.
+Cubic Doggo N01 Isaac Neucommu is upgraded from <a href="https://github.com/SphericalCowww/CubicDoggo_06Z">Cubic Doggo 06Z Neucommu</a>. The goal is to incorporate a simulation (Isaac Sim) and reinforcement learning (Isaac Lab) for walking gait control. An IMU is required.
 
 ## Setting up Isaac Sim & Issac Lab
 
