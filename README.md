@@ -56,14 +56,14 @@ And to check for the installation:
     python scripts/reinforcement_learning/rsl_rl/train.py --task=Isaac-Velocity-Rough-Anymal-C-v0 --headless
     # check "Mean reward" in output, wait 1 hr
     # after training, the following should open a GUI
-    ./isaaclab.sh play --rl_library rsl_rl --task Isaac-Velocity-Rough-Anymal-C-v0 --num_envs 20 --enable_cameras
+    ./isaaclab.sh play --rl_library rsl_rl --task Isaac-Velocity-Rough-Anymal-C-v0 --num_envs 20 --vis kit
     # to find the saved trained files:
     ls isaaclab/logs/rsl_rl/anymal_c_rough
     
     # on another window
     nvtop                                  # checking if GPU is being used
 
-Honestly, it's quite a big deal that now ROS2 Jazzy, Isaac Sim, PyTorch, and Isaac Lab all work under Python 3.12!
+Honestly, it's quite a big deal that ROS2 Jazzy, Isaac Sim, PyTorch, and Isaac Lab now all run on Python 3.12!
 
 ### URDF Import
 
