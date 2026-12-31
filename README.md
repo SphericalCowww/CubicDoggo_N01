@@ -60,7 +60,7 @@ And to check for the installation:
     # to find the saved trained files:
     ls isaaclab/logs/rsl_rl/anymal_c_rough
     
-    # on another window
+    # in another window
     nvtop                                  # checking if GPU is being used
 
 Honestly, it's quite a big deal that ROS2 Jazzy, Isaac Sim, PyTorch, and Isaac Lab now all run on Python 3.12!
